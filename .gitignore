@@ -1,0 +1,34 @@
+# Ambiente virtual
+myenv/
+venv/
+.venv/
+
+# Dados
+data/
+
+# Modelos e datasets grandes
+*.parquet
+*.pkl
+*.joblib
+*.pt
+*.pth
+*.onnx
+
+# Cache
+.cache_*
+__pycache__/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Outputs
+outputs/
+results/
+
+# Secrets
+.env
+env
+*.env
+config.py
+scripts/config.py
+scripts_topic_classification/env
